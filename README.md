@@ -493,3 +493,6 @@ These are proposed enhancements and are not features confirmed in the supplied s
 The Industrial Environmental Monitoring and Timestamp-Based Data Logging System demonstrates an ARM7 LPC2148-based embedded application integrating temperature sensing, ADC conversion, RTC date/time handling, LCD display, keypad input, external interrupts, buzzer alerts and UART communication.
 
 The project provides practical experience in Embedded C, microcontroller register programming, peripheral interfacing and basic monitoring-system design.
+## Hardware Prototype
+
+![LPC2148 Industrial Environmental Monitoring Prototype](assets/diagrams/prototype.jpeg)
