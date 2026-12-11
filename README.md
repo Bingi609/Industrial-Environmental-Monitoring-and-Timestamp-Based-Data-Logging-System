@@ -65,6 +65,10 @@ A configurable temperature threshold is used to identify over-temperature condit
 
 ## System Block Diagram
 
+
+
+![Industrial Environmental Monitoring and Timestamp-Based Data Logging System](assets/diagrams/WhatsApp%20Image%202026-12-11%20at%2010.42.00%20PM.jpeg)
+
  
 
 ## Hardware Requirements
