@@ -65,35 +65,7 @@ A configurable temperature threshold is used to identify over-temperature condit
 
 ## System Block Diagram
 
-```text
-             +------------------+
-             |    LM35 Sensor   |
-             +--------+---------+
-                      |
-                 Analog Output
-                      |
-                      v
-             +------------------+
-             |   LPC2148 ADC    |
-             +--------+---------+
-                      |
-                      v
-+-------------+   +------------------+   +-------------+
-|  4x4 Keypad |-->|  LPC2148 ARM7    |-->|  16x2 LCD   |
-+-------------+   |  Microcontroller |   +-------------+
-                  |                  |
-+-------------+   |                  |   +-------------+
-| EINT1 Input |-->|                  |-->|   Buzzer    |
-+-------------+   |                  |   +-------------+
-                  |                  |
-                  |                  |   +-------------+
-                  +--------+---------+-->| UART0 / PC  |
-                           |             +-------------+
-                           v
-                    +-------------+
-                    | Internal RTC|
-                    +-------------+
-```
+ 
 
 ## Hardware Requirements
 
@@ -493,3 +465,5 @@ These are proposed enhancements and are not features confirmed in the supplied s
 The Industrial Environmental Monitoring and Timestamp-Based Data Logging System demonstrates an ARM7 LPC2148-based embedded application integrating temperature sensing, ADC conversion, RTC date/time handling, LCD display, keypad input, external interrupts, buzzer alerts and UART communication.
 
 The project provides practical experience in Embedded C, microcontroller register programming, peripheral interfacing and basic monitoring-system design.
+## Physical Hardware kit
+![LPC2148 Industrial Environmental Monitoring Prototype](assets/diagrams/prototype.jpeg)
